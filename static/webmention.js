@@ -336,7 +336,8 @@ A more detailed example:
                 if (c.author && c.author.name) {
                     source = entities(c.author.name);
                 }
-                const link = `<a class="source" rel="nofollow ugc" href="${c[mentionSource]}">${source}</a>`;
+                const url = entities(c.mentionSource);
+                const link = `<a class="source" rel="nofollow ugc" href="${url}">${source}</a>`;
 
                 let linkclass = "name";
                 let linktext = `(${t("mention")})`;
